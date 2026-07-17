@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+backend/app/ml/artifacts/*.joblib
+backend/app/ml/artifacts/*.json
+backend/data/*.csv
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.env
